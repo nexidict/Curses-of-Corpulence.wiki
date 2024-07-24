@@ -12,6 +12,7 @@
 
 | Abbreviation | Meaning                  |
 |--------------|--------------------------|
+| LBS          | Pounds                   |
 | WG           | Weight Gain              |
 | WGS#         | Weight Gain Stage Number |
 | WL           | Weight Loss              |
