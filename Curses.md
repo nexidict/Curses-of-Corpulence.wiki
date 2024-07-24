@@ -8,7 +8,7 @@
 | Gluttonists Greatness | WG   | Permanent | WG% increased when in Gluttonists Halls                                             | 1 - 5 | ❌          | ❌      |
 | Wrecking Ball         | WG   | Permanent | At WGS6 and WGS7, jumping causes to break blocks below                              | 1     | ✔️          | ❌      |
 | Food Fight            | WG   | Permanent | Adds food value to any upcoming enemy damage                                        | 1 - 3 | ✔️          | ❌      |
-| Taking Longer         | WG   | Permanent | Energy consuming increases depending on WGS                                         | 1     | ✔️          | ❌      |
+| Farther and farther   | WG   | Permanent | Always consume energy while walking - Sweat state upon energy consumption           | 1     | ✔️          | ❌      |
 | Balooning Out         | BT   | Permanent | - MVT increase - Fills with BT - Gravity reduced (space gravity + movement)         | 1 - 5 | ✔️          | ❌      |
 
 | Abbreviation | Meaning                  |
