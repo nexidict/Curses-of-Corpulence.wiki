@@ -1,3 +1,6 @@
+> [!WARNING] Please note  
+> All of the curses listed below are ideas and concepts. These don't take in consideration any limitations of StarBound and StarPounds.  
+
 ### Table of curses
 
 | Curse Name            | Type | Duration  | Description                                                                         | Tiers | Removable? | Added? |
