@@ -6,7 +6,7 @@
 | Curse Name            | Type | Duration  | Description                                                                                                                           | Tiers | Removable? | Added? |
 | --------------------- | ---- | --------- | ------------------------------------------------------------------------------------------------------------------------------------- | ----- | ---------- | ------ |
 | True Glutton          | WG   | Permanent | Minimum LBS amount set to a certain WGS.<br>- HUN increase<br>- Disabled WL<br>- MVT decrease                                         | 1 - 7 | ✔️         | ❌      |
-| Bulking Season        | WG   | Permanent | Slow WG overtime.<br>- Food no longer adds weight<br>- Food gives less XPs                                                            | 1 - 3 | ✔️         | ❌      |
+| Bulking Up            | WG   | Permanent | Slow WG overtime.<br>- Food no longer adds weight<br>- Food gives less XPs                                                            | 1 - 3 | ✔️         | ❌      |
 | Caloric Bomb          | WG   | Temporary | Rapid WG overtime. Stops when reaching WGS7 (full).<br>- Disabled WL                                                                  | 1 - 3 | ❌          | ❌      |
 | Gluttonists Greatness | WG   | Permanent | WG% increased when in Gluttonists Halls.                                                                                              | 1 - 5 | ❌          | ❌      |
 | Wrecking Ball         | WG   | Permanent | At WGS6 and WGS7, jumping causes to break blocks below.                                                                               | 1     | ✔️         | ❌      |
