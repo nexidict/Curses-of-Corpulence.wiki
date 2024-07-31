@@ -14,7 +14,7 @@
 | Farther and farther   | WG   | Permanent | Always consume EG while walking.<br>- Sweat state upon EG consumption                                                                                  | 1     | ✔️         | ❌      |
 | Forget Fitness        | WG   | Permanent | The total amount of EG reduces depending on the WGS.                                                                                                   | 1     | ✔️         | ❌      |
 | Balooning Out         | BT   | Permanent | Changes physics depending on player WGS.<br>- MVT increase<br>- Fills with BT<br>- Removes Sweat<br>- Gravity reduced                                  | 1     | ✔️         | ❌      |
-| P-Baloon              | BT   | Temporary | Sets player's physics to space ones whenever getting fully bloated.<br>Only works if said bloat doesn't have a low amount of food value.               | 1     | ❌          | ❌      |
+| P-Baloon              | BT   | Temporary | Sets player's physics to space ones whenever getting fully bloated.<br>Only works if said bloat has a low amount of food value.               | 1     | ❌          | ❌      |
 
 | Abbreviation | Meaning                                                                                                                 |
 | ------------ | ----------------------------------------------------------------------------------------------------------------------- |
